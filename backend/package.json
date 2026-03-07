@@ -1,0 +1,22 @@
+{
+    "name": "fatia-perfeita-backend",
+    "version": "1.0.0",
+    "description": "Backend API para Fatia Perfeita",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "node scripts/clean-port.js && nodemon src/server.js",
+        "seed": "node src/database/seed.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.1",
+        "sqlite": "^5.1.1",
+        "sqlite3": "^5.1.7",
+        "uuid": "^13.0.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}

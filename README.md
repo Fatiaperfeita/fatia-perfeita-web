@@ -1,57 +1,31 @@
-# 🎂 Fatia Perfeita - Sistema de Gestão
+# React + Vite
 
-Sistema completo de gestão para confeitaria Fatia Perfeita.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 📖 Sobre
+Currently, two official plugins are available:
 
-Sistema web para gerenciar **custos, produção e pedidos** de bolos, substituindo o Notion atual e mantendo integração com WhatsApp via N8N.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## 🎯 Objetivos
+## React Compiler
 
-- ✅ Cadastro de insumos com controle de custos
-- ✅ Cadastro de produtos (bolos) com receitas e precificação automática
-- ✅ Tela de produção com geração de lista de materiais
-- ✅ Sistema de pedidos com fluxo estilo iFood
-- ✅ Dashboard com visualização organizada de pedidos
-- ✅ Integração com N8N para envio automático de confirmações via WhatsApp
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 📁 Estrutura dos Repositórios
+## Expanding the ESLint configuration
 
-| Repositório | Descrição |
-|-------------|-----------|
-| [`fatia-perfeita-prd`](https://github.com/fatia-perfeita/fatia-perfeita-prd) | Documentação completa (PRD, mockups, schemas) |
-| [`fatia-perfeita-web`](https://github.com/fatia-perfeita/fatia-perfeita-web) | Aplicação web (frontend + backend) |
-| [`fatia-perfeita-n8n`](https://github.com/fatia-perfeita/fatia-perfeita-n8n) | Workflows do N8N para automação |
-| [`fatia-perfeita-relatorios`](https://github.com/fatia-perfeita/fatia-perfeita-relatorios) | Relatórios e analytics |
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
-## 🗂️ Documentação
+## Estrutura do Projeto
 
-- [PRD - Visão Geral](PRD/01-visao-geral.md)
-- [PRD - Escopo](PRD/02-escopo.md)
-- [PRD - Requisitos](PRD/03-requisitos.md)
+fatia-perfeita/
+├── frontend/ # Aplicação React (Vite + Tailwind)
+│   ├── src/ # Código fonte do frontend
+│   ├── public/ # Assets estáticos
+│   └── package.json # Dependências do frontend
+│
+├── backend/ # API Node.js (será implementado)
+│   ├── src/ # Código fonte do backend
+│   └── package.json # Dependências do backend
+│
+└── README.md
 
-## 📅 Roadmap
-
-### Versão 1.0 (Atual)
-- [ ] Cadastro de insumos
-- [ ] Cadastro de produtos com receitas
-- [ ] Tela de produção
-- [ ] Sistema de pedidos
-- [ ] Dashboard
-- [ ] Integração N8N
-
-### Versão 2.0 (Futuro)
-- [ ] Controle de estoque
-- [ ] Alertas de estoque mínimo
-- [ ] Relatórios de custos
-- [ ] Interface para clientes
-
-## 👥 Equipe
-
-- **Natália** - Usuária principal
-- **Walison Gomes** - Desenvolvedor
-- **Abraão Gomes** - Desenvolvedor
-
-## 📝 Licença
-
-Todos os direitos reservados
