@@ -1,7 +1,5 @@
 const { getDbConnection } = require('../database/database');
-const { v4: uuidv4 } = require('uuid'); // We'll need to install uuid or use crypto, but let's use a simple generator or let SQLite handle it? The user asked for an ID TEXT PRIMARY KEY. Let's use crypto.randomUUID() supported in modern Node.js
-
-const crypto = require('crypto');
+const { v4: uuidv4 } = require('uuid');
 
 const pedidosController = {
     // Listar todos os pedidos
@@ -43,7 +41,7 @@ const pedidosController = {
                 status = 'pendente', embalagem = false, desenho = null, imagem_url = null
             } = req.body;
 
-            const id = crypto.randomUUID();
+            const id = uuidv4();
 
             const result = await db.run(
                 `INSERT INTO pedidos 
